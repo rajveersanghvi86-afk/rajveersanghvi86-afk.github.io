@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Rajveer Sanghvi</title>
+  <meta name="description" content="Rajveer Sanghvi builds browser apps that read your eyes, and the circuits and robots behind them.">
+  <meta name="theme-color" content="#17212b">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png" type="image/png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Rajveer">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,300..800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#work">Skip to projects</a>
+
+  <header class="hero">
+    <div class="hero-eye">
+      <canvas id="eye" aria-hidden="true"></canvas>
+      <p class="eye-hint" id="eyeHint">Move your finger around. Tap to blink.</p>
+    </div>
+    <div class="hero-text">
+      <h1>Rajveer<br>Sanghvi</h1>
+      <p class="lede">I build browser apps that watch your eyes and tell you when you're tired, and the circuits and robots on the side.</p>
+      <nav class="jump" aria-label="Sections">
+        <a href="#work">Projects</a>
+        <a href="#hardware">Hardware</a>
+        <a href="#competitions">Competitions</a>
+        <a href="https://github.com/rajveersanghvi86-afk">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="work" class="block">
+      <h2>Apps that read your face</h2>
+      <p class="intro">Most of what I make runs a face-tracking model in the browser. The camera feed never leaves your device.</p>
+
+      <article class="project feature">
+        <div class="project-head">
+          <h3>NeuroPulse</h3>
+          <p class="badge">Shortlisted for an award, Veritas AI Hackathon 2026</p>
+        </div>
+        <p>Estimates how tired you are during long screen sessions and video calls. It measures how long your eyes stay closed, how slowly you blink, your reaction time and how harsh the call audio is, then rolls it into one fatigue score with a confidence level.</p>
+        <p class="stack">React, TypeScript, MediaPipe Face Landmarker, Web Audio API</p>
+        <p class="links">
+          <a href="https://rajveersanghvi86-afk.github.io/NeuroPulse/">Open the app</a>
+          <a href="https://github.com/rajveersanghvi86-afk/NeuroPulse">Code</a>
+          <a href="https://github.com/rajveersanghvi86-afk/NeuroPulse---Android">Android version</a>
+        </p>
+      </article>
+
+      <div class="grid">
+        <article class="project">
+          <h3>VibeIQ</h3>
+          <p>Live feedback during a pitch or meeting: where you're looking, how you come across, all inside the browser with no server.</p>
+          <p class="links">
+            <a href="https://rajveersanghvi86-afk.github.io/VibeIQ/">Open the app</a>
+            <a href="https://github.com/rajveersanghvi86-afk/VibeIQ">Code</a>
+          </p>
+        </article>
+        <article class="project">
+          <h3>GazeIQ</h3>
+          <p>A public-speaking coach. It checks whether you're looking at the lens or reading notes, and counts your words per minute as you talk.</p>
+          <p class="links"><a href="https://github.com/rajveersanghvi86-afk/GazeIQ">Code</a></p>
+        </article>
+        <article class="project">
+          <h3>FocusEye</h3>
+          <p>A desktop app that reminds you about the 20-20-20 rule, notices when you slump, and tracks your deep-work focus. Fully offline.</p>
+          <p class="stack">Tauri v2, Rust, JavaScript</p>
+          <p class="links"><a href="https://github.com/rajveersanghvi86-afk/FocusEye">Code</a></p>
+        </article>
+        <article class="project">
+          <h3>SaccadeGaze</h3>
+          <p>Measures how quickly your eyes jump to a new target on screen, using iris tracking from a normal webcam.</p>
+          <p class="links"><a href="https://github.com/rajveersanghvi86-afk/SaccadeGaze">Code</a></p>
+        </article>
+      </div>
+
+      <article class="project wide">
+        <div class="project-head">
+          <h3>AirWise Pro</h3>
+        </div>
+        <p>Live air quality for any city: the AQI right now, the best time to go outside, mask advice, a 7-day forecast, a map and alerts. Works offline and in 28 languages, including 11 Indian ones.</p>
+        <p class="links">
+          <a href="https://rajveersanghvi86-afk.github.io/airwise-pro/">Open the app</a>
+          <a href="https://github.com/rajveersanghvi86-afk/airwise-pro">Code</a>
+        </p>
+      </article>
+    </section>
+
+    <section id="hardware" class="block hardware">
+      <h2>Hardware</h2>
+      <p class="intro">Schematics, PCBs and the code that runs on them.</p>
+      <ul class="hw-list">
+        <li>
+          <h3><a href="https://github.com/rajveersanghvi86-afk/Circuit-for-a-maze-solving-bot.">Maze-solving bot</a></h3>
+          <p>Line-following robot that solves a maze on its own using IR sensors. Finished 4th at IIT Techfest Meshmerize with a 70-second run.</p>
+        </li>
+        <li>
+          <h3><a href="https://github.com/rajveersanghvi86-afk/Hack-club-drone">Drone flight board</a></h3>
+          <p>A drone PCB designed in KiCad for Hack Club, with the flight-control code and a bill of materials.</p>
+        </li>
+        <li>
+          <h3><a href="https://github.com/rajveersanghvi86-afk/Precision-Half-Wave-Rectifier">Precision half-wave rectifier</a></h3>
+          <p>An op-amp circuit that rectifies tiny AC signals without losing the 0.7 V a plain diode drops.</p>
+        </li>
+        <li>
+          <h3><a href="https://github.com/rajveersanghvi86-afk/Plant-manning-Communication-system">Plant care system</a></h3>
+          <p>Arduino Uno setup that looks after a plant and shows its status on an LCD.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section id="competitions" class="block">
+      <h2>Competitions</h2>
+      <ol class="timeline">
+        <li><span class="when">Nov 2026</span><span class="what">Veritas AI Hackathon, Health track. NeuroPulse shortlisted for an award.</span></li>
+        <li><span class="when">Nov 2026</span><span class="what">Zonal Informatics Olympiad (ZIO)</span></li>
+        <li><span class="when">Nov 2026</span><span class="what">AMC 10A</span></li>
+        <li><span class="when">Earlier</span><span class="what">IIT Techfest Meshmerize. Maze bot placed 4th.</span></li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="install" id="install">
+      <h2>Keep this on your phone</h2>
+      <p id="installText">In Chrome, open the menu and tap <strong>Add to Home screen</strong> or <strong>Install app</strong>.</p>
+      <button type="button" id="installBtn" hidden>Install app</button>
+    </div>
+    <p class="small">Find me on <a href="https://github.com/rajveersanghvi86-afk">GitHub</a>.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
