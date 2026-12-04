@@ -17,7 +17,7 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <a class="skip" href="#work">Skip to projects</a>
+  <a class="skip" href="#recent">Skip to content</a>
 
   <header class="hero">
     <div class="hero-eye">
@@ -26,17 +26,63 @@
     </div>
     <div class="hero-text">
       <h1>Rajveer<br>Sanghvi</h1>
-      <p class="lede">I build browser apps that watch your eyes and tell you when you're tired, and the circuits and robots on the side.</p>
+      <p class="lede">I'm a student who goes after hard problems in maths, physics, chemistry and computing. I compete in olympiads, build AI apps and robots, and have published two research papers of my own.</p>
+      <p class="lede-facts">AIME qualifier from both the AMC 10A and 10B. Asia Champion in the Harvard Crimson Global competition. National finalist in robotics and coding.</p>
       <nav class="jump" aria-label="Sections">
+        <a href="#recent">Recent</a>
         <a href="#work">Projects</a>
         <a href="#hardware">Hardware</a>
-        <a href="#competitions">Competitions</a>
+        <a href="awards.html">All awards</a>
         <a href="https://github.com/rajveersanghvi86-afk">GitHub</a>
       </nav>
     </div>
   </header>
 
   <main>
+    <section id="recent" class="block">
+      <h2>Recent competitions</h2>
+      <p class="intro">November and December 2026.</p>
+      <ul class="awards">
+        <li class="award top">
+          <p class="result">Qualified for the AIME, twice</p>
+          <h3>AMC 10A and AMC 10B</h3>
+          <p class="full">American Mathematics Competitions, run by the Mathematical Association of America</p>
+          <p>The AIME (American Invitational Mathematics Examination) is invitation-only. Historically about the top 2.5% of AMC 10 takers get in, and it is the next step towards the USA Junior Math Olympiad.</p>
+        </li>
+        <li class="award">
+          <p class="result">Shortlisted for an award</p>
+          <h3>Veritas AI Hackathon</h3>
+          <p class="full">48-hour online AI build sprint, Health track</p>
+          <p>My team's entry, <a href="https://rajveersanghvi86-afk.github.io/NeuroPulse/">NeuroPulse</a>, was shortlisted, and we presented it to the judges at the award ceremony.</p>
+        </li>
+        <li class="award">
+          <p class="result">Reached the Nationals</p>
+          <h3>National Robotics League</h3>
+          <p class="full">Run by The Innovation Story with IIT Bombay, for grades 7 to 12</p>
+          <p>Competed as part of my school's robotics team and made it to the national round at VJTI (Veermata Jijabai Technological Institute), Mumbai.</p>
+        </li>
+        <li class="award">
+          <p class="result">Cleared round 1, seeded into SparkX</p>
+          <h3>GLF AI Olympiad</h3>
+          <p class="full">Global Learning Foundation, with STEMLearn.AI and Techfest, IIT Bombay</p>
+          <p>Advanced to the second round and earned a direct seed into the SparkX innovation challenge at IIT Bombay.</p>
+        </li>
+        <li class="award">
+          <p class="result">Participated</p>
+          <h3>ZIO</h3>
+          <p class="full">Zonal Informatics Olympiad, run by IARCS</p>
+          <p>The first stage of the Indian Computing Olympiad, which picks India's team for the International Olympiad in Informatics (IOI).</p>
+        </li>
+        <li class="award">
+          <p class="result">Competing</p>
+          <h3>IMLC</h3>
+          <p class="full">International Machine Learning Competition</p>
+          <p>Three rounds over five months for school and university students worldwide, ending with a supervised final exam.</p>
+        </li>
+      </ul>
+      <p class="more"><a href="awards.html">See every award and competition</a></p>
+    </section>
+
     <section id="work" class="block">
       <h2>Apps that read your face</h2>
       <p class="intro">Most of what I make runs a face-tracking model in the browser. The camera feed never leaves your device.</p>
@@ -117,24 +163,23 @@
       </ul>
     </section>
 
-    <section id="competitions" class="block">
-      <h2>Competitions</h2>
-      <ol class="timeline">
-        <li><span class="when">Nov 2026</span><span class="what">Veritas AI Hackathon, Health track. NeuroPulse shortlisted for an award.</span></li>
-        <li><span class="when">Nov 2026</span><span class="what">Zonal Informatics Olympiad (ZIO)</span></li>
-        <li><span class="when">Nov 2026</span><span class="what">AMC 10A</span></li>
-        <li><span class="when">Earlier</span><span class="what">IIT Techfest Meshmerize. Maze bot placed 4th.</span></li>
-      </ol>
+    <section id="earlier" class="block">
+      <h2>Earlier highlights</h2>
+      <ul class="highlights">
+        <li><strong>Asia Champion and highest scorer, Chemistry and Physics</strong> in the Harvard Crimson Global competition</li>
+        <li><strong>Top 40 finalist</strong> in a national hackathon held at Microsoft India's office in Delhi</li>
+        <li><strong>Nationals, representing Mumbai</strong> at Codeavour, an international AI, coding and robotics competition</li>
+        <li><strong>4th place</strong> at Meshmerize, Techfest IIT Bombay</li>
+        <li><strong>Gold</strong> in SASMO (Singapore and Asian Schools Math Olympiad)</li>
+        <li><strong>Two research papers</strong> written and published myself</li>
+      </ul>
+      <p class="more"><a href="awards.html">See every award and competition</a></p>
     </section>
   </main>
 
   <footer class="foot">
-    <div class="install" id="install">
-      <h2>Keep this on your phone</h2>
-      <p id="installText">In Chrome, open the menu and tap <strong>Add to Home screen</strong> or <strong>Install app</strong>.</p>
-      <button type="button" id="installBtn" hidden>Install app</button>
-    </div>
-    <p class="small">Find me on <a href="https://github.com/rajveersanghvi86-afk">GitHub</a>.</p>
+    <p class="foot-line">Rajveer Sanghvi</p>
+    <p class="small"><a href="awards.html">Awards</a> &nbsp; <a href="https://github.com/rajveersanghvi86-afk">GitHub</a></p>
   </footer>
 
   <script src="app.js"></script>

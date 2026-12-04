@@ -4,6 +4,7 @@
   /* ---------------- The eye ---------------- */
   const canvas = document.getElementById("eye");
   const hint = document.getElementById("eyeHint");
+  if (canvas) {
   const ctx = canvas.getContext("2d");
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
@@ -211,43 +212,7 @@
   resize();
   window.addEventListener("resize", resize);
   requestAnimationFrame(draw);
-
-  /* ---------------- Install as an app ---------------- */
-  const installBtn = document.getElementById("installBtn");
-  const installText = document.getElementById("installText");
-  let deferred = null;
-
-  const standalone = window.matchMedia("(display-mode: standalone)").matches || window.navigator.standalone;
-  const isIOS = /iphone|ipad|ipod/i.test(navigator.userAgent);
-
-  if (standalone) {
-    installText.textContent = "You're using the installed app.";
-  } else if (isIOS) {
-    installText.innerHTML = "In Safari, tap <strong>Share</strong>, then <strong>Add to Home Screen</strong>.";
   }
-
-  window.addEventListener("beforeinstallprompt", e => {
-    e.preventDefault();
-    deferred = e;
-    installBtn.hidden = false;
-    installText.textContent = "Install it and it opens like a normal app, with its own icon.";
-  });
-
-  installBtn.addEventListener("click", async () => {
-    if (!deferred) return;
-    deferred.prompt();
-    const choice = await deferred.userChoice;
-    deferred = null;
-    installBtn.hidden = true;
-    installText.textContent = choice.outcome === "accepted"
-      ? "Installed. Look for it on your home screen."
-      : "Not installed. You can still add it later from Chrome's menu.";
-  });
-
-  window.addEventListener("appinstalled", () => {
-    installBtn.hidden = true;
-    installText.textContent = "Installed. Look for it on your home screen.";
-  });
 
   if ("serviceWorker" in navigator) {
     window.addEventListener("load", () => {

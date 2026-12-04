@@ -1,8 +1,9 @@
 // Bump this when you change the site so phones pick up the new version.
-const CACHE = "rajveer-v1";
+const CACHE = "rajveer-v2";
 const SHELL = [
   "./",
   "index.html",
+  "awards.html",
   "style.css",
   "app.js",
   "manifest.webmanifest",

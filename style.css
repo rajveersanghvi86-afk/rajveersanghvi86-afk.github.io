@@ -185,21 +185,71 @@ h3 {
   color: var(--paper);
   padding: 3rem 1.25rem max(2rem, env(safe-area-inset-bottom));
 }
-.foot > * { max-width: 64rem; margin-left: auto; margin-right: auto; }
 .foot a { color: var(--amber); }
-.install h2 { color: var(--paper); }
-.install p { color: #d5dde2; max-width: 34rem; margin: 0 0 1rem; }
-#installBtn {
-  font: inherit;
-  font-weight: 700;
-  font-size: 1.0625rem;
-  background: var(--amber);
-  color: var(--ink);
-  border: 0;
-  padding: 0.8rem 1.4rem;
-  border-radius: 999px;
-  cursor: pointer;
-  min-height: 48px;
+.foot-line { margin: 0; font-weight: 700; font-size: 1.25rem; font-variation-settings: "opsz" 32, "wdth" 85; }
+.small { font-size: 0.9375rem; color: #9aa8b3; margin: 0.5rem 0 0; }
+
+/* ---------- Hero facts ---------- */
+.lede-facts {
+  margin: -0.5rem 0 1.5rem;
+  padding-left: 0.9rem;
+  border-left: 3px solid var(--amber);
+  color: #d5dde2;
+  font-size: 1rem;
+  max-width: 34rem;
 }
-#installBtn:active { transform: translateY(1px); }
-.small { font-size: 0.9375rem; color: #9aa8b3; margin-top: 2.5rem; }
+
+/* ---------- Awards ---------- */
+.awards { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; }
+.award { padding: 1.25rem 0; border-bottom: 1px solid var(--line); }
+.award:first-child { padding-top: 0.25rem; }
+.award:last-child { border-bottom: 0; }
+.award p { margin: 0; max-width: 40rem; }
+.award .result {
+  color: var(--iris);
+  font-weight: 700;
+  font-size: 0.9375rem;
+  margin-bottom: 0.15rem;
+}
+.award h3 { margin: 0 0 0.15rem; }
+.award .full { color: var(--muted); font-size: 0.9375rem; margin-bottom: 0.5rem; }
+.award.top {
+  background: #fff;
+  border-left: 6px solid var(--amber);
+  border-bottom: 0;
+  padding: 1.25rem;
+  margin-bottom: 0.75rem;
+}
+.award.top .result { color: var(--ink); font-size: 1.0625rem; }
+@media (min-width: 46rem) {
+  .award:not(.top) { display: grid; grid-template-columns: 15rem 1fr; column-gap: 2rem; }
+  .award:not(.top) .result { grid-column: 1; grid-row: 1 / span 3; padding-top: 0.25rem; }
+  .award:not(.top) > :not(.result) { grid-column: 2; }
+}
+
+.more { margin: 1.75rem 0 0; font-weight: 700; }
+
+.highlights { list-style: none; margin: 0; padding: 0; }
+.highlights li { padding: 0.8rem 0; border-bottom: 1px dashed var(--line); max-width: 44rem; }
+.highlights li:last-child { border-bottom: 0; }
+
+.group {
+  margin: 2.25rem 0 0.75rem;
+  font-size: 1.05rem;
+  color: var(--muted);
+  font-weight: 700;
+}
+.group:first-of-type { margin-top: 1rem; }
+
+/* ---------- Awards page header ---------- */
+.page-head {
+  background: var(--ink);
+  color: var(--paper);
+  padding: max(1.25rem, env(safe-area-inset-top)) 1.25rem 2.5rem;
+}
+.page-head, .foot { padding-left: max(1.25rem, calc((100% - 64rem) / 2 + 1.25rem)); padding-right: max(1.25rem, calc((100% - 64rem) / 2 + 1.25rem)); }
+.back { color: var(--amber); font-weight: 700; display: inline-block; }
+.page-title {
+  margin: 1.5rem 0 0.75rem;
+  font-size: clamp(2.6rem, 11vw, 5rem);
+}
